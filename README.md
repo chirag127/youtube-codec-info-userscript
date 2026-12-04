@@ -1,3 +1,5 @@
+> Maintained in [chirag127/youtube-codec-info-userscript](https://github.com/chirag127/youtube-codec-info-userscript). [Install](https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # YouTube Codec Info Overlay
 
 Shows the active video codec, resolution, and decode status as an overlay on YouTube so
@@ -15,7 +17,7 @@ you the real codec, resolution, readyState, and errors so you can confirm which 
 
 First read the shared **[userscript install guide](https://github.com/chirag127/userscript-install-guide)** (how to set up ScriptCat / Tampermonkey). Then click:
 
-**[Install youtube-codec-info-userscript.user.js](https://github.com/chirag127/youtube-codec-info-userscript/raw/main/youtube-codec-info-userscript.user.js)**
+**[Install youtube-codec-info.user.js](https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js)**
 
 ## Use
 

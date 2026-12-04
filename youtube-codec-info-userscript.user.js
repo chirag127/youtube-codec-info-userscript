@@ -9,9 +9,9 @@
 // @match        https://m.youtube.com/*
 // @icon         data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='20'%3E%F0%9F%94%8B%3C/text%3E%3C/svg%3E
 // @homepageURL  https://github.com/chirag127/youtube-codec-info-userscript
-// @supportURL   https://github.com/chirag127/youtube-codec-info-userscript/issues
-// @downloadURL  https://github.com/chirag127/youtube-codec-info-userscript/raw/main/youtube-codec-info-userscript.user.js
-// @updateURL    https://github.com/chirag127/youtube-codec-info-userscript/raw/main/youtube-codec-info-userscript.user.js
+// @supportURL  https://github.com/chirag127/youtube-codec-info-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/youtube-codec-info-userscript/main/youtube-codec-info.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
